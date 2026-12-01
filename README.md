@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DevOps Environment Setup
 
 ## Project Overview
@@ -31,3 +32,6 @@ This project documents the setup and configuration of a local DevOps development
 5. Install cloud and infrastructure tools.
 6. Verify installations and security.
 7. Document the setup and provide evidence.
+=======
+
+>>>>>>> e33ed6160d84ca0baea2ba582d01d5b2729aa8c2
